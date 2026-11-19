@@ -422,3 +422,9 @@ body{font-optical-sizing:auto}
 .contact.closing .id-role,.contact.closing .id-role a{color:var(--ut)}
 .contact.closing .link-buttons a{background:var(--ink);color:#fff}
 .contact.closing .link-buttons a:hover{background:var(--accent)}
+.research-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:0;gap:18px}
+.research-cards li{padding:20px;background:var(--soft);border-top:2px solid var(--accent)}
+.research-cards li>span{display:block;font-size:11px;color:var(--accent);font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.research-cards h3{font-size:20px;margin:10px 0}
+.research-cards p{font-size:14px;line-height:1.65;color:var(--muted)}
+@media(max-width:800px){.research-cards{grid-template-columns:1fr;gap:12px}.research-cards li{padding:16px}.research-cards h3{font-size:18px}}

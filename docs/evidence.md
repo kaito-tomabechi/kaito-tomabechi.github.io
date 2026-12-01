@@ -13,14 +13,14 @@ The recordings and figures come from separate runs. None is presented as one uni
 
 ## Impact
 
-The author reconfirmed the production thin-film comparison: 40 hours of manual work became 2 minutes of operator input plus 3 hours of unattended operation. The figure covers acquiring and saving the selected image series. It is specific to that workflow; it is not a 1200× end-to-end speedup and does not include sample setup.
+The author reconfirmed the production thin-film comparison: 40 hours of manual work became 2 minutes of operator input plus 3 hours of unattended operation. The figure covers acquiring and saving the selected image series. It is specific to that workflow; it is not a 1200× end-to-end speedup and does not include sample setup. The author also reports that a comparison with manual measurement showed the system to be more precise in focusing, alignment and extinction-angle determination; this folder holds no record of that comparison.
 
 ![40 hours of manual work versus two minutes of input and three hours unattended](../assets/time-comparison-v2.svg)
 
-The platform is now a core part of the group's research infrastructure, used daily by five members. In the author's master's research on spin-torque phenomena in the topological antiferromagnet Mn₃Sn, the author reports that its exhaustive screening has produced several qualitatively new findings; a paper is in preparation. The fellowships, selections and awards listed on the page, other than the Qiskit Fall Fest prize, were given for this work.
+The platform is now a core part of the group's research infrastructure, used daily by five members. In the author's master's research on spin-torque phenomena in the topological antiferromagnet Mn₃Sn, the author reports that its exhaustive screening let the author establish reproducible spin–orbit-torque control of the magnetic order in thin-film devices the author fabricated and quantify the response, and that it produced several qualitatively new findings; a paper on them is in preparation. The fellowships, selections and awards listed under “Honors and awards” on the page, other than the Qiskit Fall Fest prize, were given for this work.
 
 Cumulative use, from the laboratory's run records (checked 29 October 2026):
-- **Images:** 315,000+ instrument images saved by automated acquisition, March–October 2026. Copies on two drives are counted once; derived analysis outputs and backups are excluded. The sessions before late May have no run log; the author confirms they were automated.
+- **Images:** 315,000+ instrument images saved by automated acquisition, March–October 2026. Copies on two drives are counted once; derived analysis outputs and backups are excluded. The sessions before late May have no run log; the author confirms they were automated. The author reports that this total is about 100 times the earlier manually acquired total (a few thousand images); the manual total is not in the run records.
 - **Hours:** 1,000+ hours of logged automated runs, May–October 2026, summed from start to end of each logged run. Runs before late May were not logged and are not counted.
 - **Devices:** 124 distinct device positions on 14 samples with at least one automatically acquired image. Film-screening regions are counted separately.
 - **Longest single run:** 65 h 54 min (18–20 July 2026), executed by the measurement pipeline. Its log contains no pause, resume, stop or operator event.
@@ -30,14 +30,14 @@ Cumulative use, from the laboratory's run records (checked 29 October 2026):
 The laboratory built the original MOKE microscope. Everything else on the page is the author's work:
 
 - adding a motorized stage and polarizers to the existing microscope;
-- the LabVIEW connection, the PC control pipeline and the bridge that lets AI agents operate it;
+- a LabVIEW implementation replacing the vendor's closed control software, the PC control pipeline and the layer that lets AI agents operate the instruments (Model Context Protocol over GPIB or USB);
 - image-based targeting, autofocus and batch execution;
 - transfer and waiting-time coordination;
 - analysis panels, visualization and report generation;
 - automated CAD layout;
 - every measurement and analysis shown.
 
-The IPA 2026 selection is publicly listed in the [official announcement](https://www.ipa.go.jp/jinzai/mitou/it/2026/koubokekka.html). The MERIT Excellent Poster Award is recorded in the author's CV. The August JST-Mirai site-visit demonstration is documented in the corresponding presentation materials; the author was the only student presenter. It is a demonstration, not an award or an institutional endorsement.
+The IPA 2026 selection is publicly listed in the [official announcement](https://www.ipa.go.jp/jinzai/mitou/it/2026/koubokekka.html). The MERIT Excellent Poster Award is recorded in the author's CV. The August JST-Mirai site-visit demonstration is documented in the corresponding presentation materials; the author was the only student presenter. It is a demonstration, not an award or an institutional endorsement. The author also reports being selected as the sole student speaker at the plenary meeting of the same national project (over 40 researchers).
 
 ## What remains private
 

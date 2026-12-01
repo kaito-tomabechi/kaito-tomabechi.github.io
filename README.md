@@ -16,14 +16,14 @@ The concept video illustrates the system with original music and sound effects; 
 
 ## What I built
 
-- **Instrument automation:** I added a motorized stage and polarizers to the laboratory's existing MOKE microscope, connected it to LabVIEW, and built the control pipeline and the bridge that lets AI agents operate it.
+- **Instrument automation:** I added a motorized stage and polarizers to the laboratory's existing MOKE microscope, replaced the vendor's closed control software with my own LabVIEW implementation, and built the control pipeline and the layer that lets AI agents operate the instruments (Model Context Protocol over GPIB or USB).
 - **From placement to measurement:** image recognition establishes coordinates, locates devices, aligns and focuses them for batch acquisition.
 - **Recovery without human intervention:** on 18 September 2026, the resident LLM diagnosed a save failure, repaired the workflow and resumed acquisition. Nineteen completed cells stayed unchanged; the interrupted cell produced its five measurement images.
 - **From measurement to interpretation and design:** Development, Experiment and Analysis agents connect acquisition, transfer, analysis, reports and automated CAD layout.
 
 **Production thin-film result: 40 hours of manual work → 2 minutes of operator input + 3 hours of unattended measurement.** Operator time and machine time are counted separately.
 
-**In routine use: 315,000+ images acquired automatically (March–October 2026), 124 devices measured on 14 samples, 1,000+ hours of logged automated runs, and a longest single unattended run of 66 hours.** Detailed records from part of the runs document four agent repairs during physical runs (September–October 2026). The platform is now a core part of the group's research infrastructure, used daily by five members; in my master's research on spin-torque phenomena in the topological antiferromagnet Mn₃Sn, its exhaustive screening has produced several qualitatively new findings, and a paper is in preparation.
+**In routine use: 315,000+ images acquired automatically (March–October 2026), 124 devices measured on 14 samples, 1,000+ hours of logged automated runs, and a longest single unattended run of 66 hours.** Detailed records from part of the runs document four agent repairs during physical runs (September–October 2026). The platform is now a core part of the group's research infrastructure, used daily by five members; in my master's research on spin-torque phenomena in the topological antiferromagnet Mn₃Sn, its exhaustive screening let me establish reproducible spin–orbit-torque control of the magnetic order in thin-film devices I fabricated, and quantify the response. It also produced several qualitatively new findings, and a paper on them is in preparation.
 
 ## Inspect the work
 
@@ -35,10 +35,10 @@ The concept video illustrates the system with original music and sound effects; 
 
 [Evidence and scope](docs/evidence.md) · [Media provenance](docs/media.md)
 
-The laboratory built the original MOKE microscope. Everything else here is my work: the hardware automation, the LabVIEW connection, all software (architecture, recognition and coordinate cache, autofocus, batch control, supervision and recovery, data transfer, analysis panels, automated reports and CAD layout), and every measurement and analysis shown.
+The laboratory built the original MOKE microscope. Everything else here is my work: the hardware automation, the LabVIEW implementation, all software (architecture, recognition and coordinate cache, autofocus, batch control, supervision and recovery, data transfer, analysis panels, automated reports and CAD layout), and every measurement and analysis shown.
 
-**2026 IPA MITOU selection** ([official announcement](https://www.ipa.go.jp/jinzai/mitou/it/2026/koubokekka.html)) · **MERIT Camp Excellent Poster Award** · Live demonstration at an **August 2026 JST-Mirai site visit**, as the only student presenter.
+**2026 IPA MITOU selection** ([official announcement](https://www.ipa.go.jp/jinzai/mitou/it/2026/koubokekka.html)) · **Excellent Poster Award at UTokyo’s MERIT fellowship retreat** · Live demonstration at an **August 2026 JST-Mirai site visit**, as the only student presenter.
 
 Production systems and code remain private, including instrument adapters, prompts, safety implementation and research datasets. No open-source license is granted. Selected presentation media are not a release of the underlying datasets.
 
-Next, I want to bring agentic experiments to quantum materials, where new behaviour often hides in a narrow window of samples and conditions, and to search that window far more thoroughly than a person can. I am applying to PhD programs for Fall 2027. [Contact me](mailto:kaito-tomabechi501665@g.ecc.u-tokyo.ac.jp).
+Next, I aim to bring agentic experiments to quantum materials, where new behaviour often hides in a narrow window of samples and conditions, and to search that window far more thoroughly than a person can. I am applying to PhD programs for Fall 2027. [Contact me](mailto:kaito-tomabechi501665@g.ecc.u-tokyo.ac.jp).
